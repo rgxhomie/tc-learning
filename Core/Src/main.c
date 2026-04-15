@@ -61,6 +61,7 @@ int main(void) {
     MX_TIM12_Init();
   }
   
+  // Game
   rand_state ^= HAL_GetTick();
   GAME_STATE game_state = GAME_STATE_IDLE;
   short preparing_counter = 0;
