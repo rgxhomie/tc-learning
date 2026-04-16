@@ -1,0 +1,48 @@
+# 🔧 Build folders
+/build/
+/Debug/
+/Release/
+/*.elf
+/*.bin
+/*.hex
+/*.map
+
+# 🧠 Object files
+*.o
+*.d
+*.su
+*.lst
+
+# 📦 Libraries / archives
+*.a
+
+# 🧾 Logs
+*.log
+
+# 💻 OS files
+.DS_Store
+Thumbs.db
+
+# 🔐 VSCode (optional)
+.vscode/
+
+# 🔐 Eclipse / STM32CubeIDE
+.metadata/
+.settings/
+*.launch
+*.cproject
+*.project
+
+# 🧪 Temporary files
+*.tmp
+*.bak
+*~
+
+# 🧰 Toolchain files
+*.stackdump
+
+# 🧬 CubeMX generated backups
+*.ioc.bak
+
+# 🧾 Linker outputs
+*.ld.bak
